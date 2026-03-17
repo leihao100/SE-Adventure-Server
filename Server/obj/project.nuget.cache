@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "S64qJdr2lAfimEeCAtK8ld5aZwGi/s6doablJFb/1oK8icIpB8bievK4V9uembWEj/ewEUJOUszlyvZoTvF1BA==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\leiha\\Desktop\\sjtus\\Common\\Server\\Server.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\leiha\\.nuget\\packages\\newtonsoft.json\\13.0.1\\newtonsoft.json.13.0.1.nupkg.sha512",
+    "C:\\Users\\leiha\\.nuget\\packages\\microsoft.netcore.app.runtime.linux-x64\\7.0.9\\microsoft.netcore.app.runtime.linux-x64.7.0.9.nupkg.sha512",
+    "C:\\Users\\leiha\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.linux-x64\\7.0.9\\microsoft.aspnetcore.app.runtime.linux-x64.7.0.9.nupkg.sha512",
+    "C:\\Users\\leiha\\.nuget\\packages\\microsoft.netcore.app.host.linux-x64\\7.0.9\\microsoft.netcore.app.host.linux-x64.7.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}
